@@ -1,5 +1,3 @@
-# 🔗 Encurtador de Links API
-
 API REST para encurtar URLs, consultar links e estatísticas de acesso e cadastrar usuários. O servidor usa Express e PostgreSQL; o banco pode ser hospedado no Neon ou em outro serviço compatível com PostgreSQL.
 
 ## 🛠️ Tecnologias
